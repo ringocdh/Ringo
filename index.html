@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>The Ringo Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>The Ringo Menu</h1>
+  <p>Order a drink. Talk about life</p>
+</header>
+
+<main class="menu">
+  <div class="card" data-id="margarita">
+    <h2>Margarita</h2>
+    <span>Health</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="oldfashioned">
+    <h2>Old Fashioned</h2>
+    <span>Relationships</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="negroni">
+    <h2>Negroni</h2>
+    <span>Work</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="highball">
+    <h2>Whiskey Highball</h2>
+    <span>Stability</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="mojito">
+    <h2>Mojito</h2>
+    <span>Growth</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="gintonic">
+    <h2>Gin & Tonic</h2>
+    <span>Freedom</span>
+    <button>Order</button>
+  </div>
+
+  <div class="card" data-id="espresso">
+    <h2>Espresso Martini</h2>
+    <span>Meaning</span>
+    <button>Order</button>
+  </div>
+</main>
+
+<div class="modal" id="modal">
+  <div class="modal-content">
+    <button id="close">✕</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
